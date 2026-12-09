@@ -1,0 +1,15 @@
+{
+  "listenHost": "127.0.0.1",
+  "listenPort": 3000,
+  "targetProtocol": "https",
+  "targetHost": "2001:ee0:1af:aed:2b41:a8fe:e2f5:33cb",
+  "ipVersion": "auto",
+  "targetPort": 8080,
+  "tlsMode": "auto",
+  "tlsMinVersion": "TLSv1",
+  "tlsMaxVersion": "TLSv1.3",
+  "cipherProfile": "legacy",
+  "customCiphers": "ALL:@SECLEVEL=0",
+  "rejectUnauthorized": false,
+  "timeoutMs": 30000
+}
